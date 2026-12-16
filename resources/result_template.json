@@ -1,0 +1,19 @@
+{
+  "case_id": "<actual case id>",
+  "status": "completed",
+  "result": {
+    "main_finding": "<evidence-backed finding>",
+    "figure": "<relative path>",
+    "caption": "<relative path>",
+    "data_summary": "<relative path>"
+  },
+  "evidence": {
+    "source_files": [],
+    "source_fingerprint": "sha256:<hash>",
+    "rules": [],
+    "artifacts": []
+  },
+  "quality_checks": [],
+  "uncertainty": [],
+  "change_record": []
+}

@@ -1,0 +1,7 @@
+condition,dose_mg,response,day
+control,0,10.2,1
+control,0,11.1,2
+control,0,9.8,3
+treated,5,14.4,1
+treated,5,15.0,2
+treated,5,13.7,3

@@ -1,0 +1,31 @@
+{
+  "name": "research-figure-accessible",
+  "version": "1.0.0",
+  "categorical": [
+    {"name": "blue", "hex": "#0072B2", "marker": "o", "line": "-"},
+    {"name": "orange", "hex": "#E69F00", "marker": "s", "line": "--"},
+    {"name": "green", "hex": "#009E73", "marker": "^", "line": "-."},
+    {"name": "vermilion", "hex": "#D55E00", "marker": "D", "line": ":"},
+    {"name": "purple", "hex": "#CC79A7", "marker": "P", "line": "-"},
+    {"name": "sky", "hex": "#56B4E9", "marker": "X", "line": "--"},
+    {"name": "yellow", "hex": "#F0E442", "marker": "v", "line": "-."},
+    {"name": "black", "hex": "#000000", "marker": "*", "line": ":"}
+  ],
+  "sequential": {
+    "low": "#F7FBFF",
+    "mid": "#6BAED6",
+    "high": "#08306B"
+  },
+  "diverging": {
+    "low": "#B2182B",
+    "mid": "#F7F7F7",
+    "high": "#2166AC",
+    "midpoint": 0
+  },
+  "grayscale_order": ["#111111", "#444444", "#777777", "#AAAAAA", "#D5D5D5"],
+  "rules": [
+    "Do not use rainbow or red/green-only encodings.",
+    "For ordered data use a sequential scale; use diverging only with a meaningful midpoint.",
+    "When color is essential, add marker or line-style redundancy and test grayscale separation."
+  ]
+}

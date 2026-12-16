@@ -1,0 +1,7 @@
+# The Playground scientific-python image already supplies these libraries.
+# Pinning is intentionally left to the execution image; install only when
+# running the reusable renderer outside Playground.
+matplotlib>=3.8
+numpy>=1.24
+pandas>=2.0
+Pillow>=10.0
